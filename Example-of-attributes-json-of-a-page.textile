@@ -1,0 +1,92 @@
+<pre><code>
+[
+  {
+    "name": "test.attribute.dateOfBirth",
+    "values": [
+      {
+        "dateValue": "902527200000"
+      }
+    ]
+  },
+  {
+    "name": "test.attribute.departments",
+    "values": [
+      {
+        "link": "page\/2np21csh1lvfsc9fwqn0wbir4"
+      }
+    ]
+  },
+  {
+    "name": "test.attribute.familyName",
+    "values": [
+      {
+        "string": "Kohl"
+      }
+    ]
+  },
+  {
+    "name": "test.attribute.gender",
+    "values": [
+      {
+        "string": "1.male"
+      }
+    ]
+  },
+  {
+    "name": "test.attribute.hierarchyRoots",
+    "values": [
+      {
+        "link": "page\/5qdh0i77xbnyn3nv2uaupbv39"
+      }
+    ]
+  },
+  {
+    "name": "test.attribute.hierarchyRootsWithoutDuplicates",
+    "values": [
+      {
+        "link": "page\/5qdh0i77xbnyn3nv2uaupbv39"
+      }
+    ]
+  },
+  {
+    "name": "test.attribute.hireDate",
+    "values": [
+      {
+        "dateValue": "1538344800000"
+      }
+    ]
+  },
+  {
+    "name": "test.attribute.leftCompany",
+    "values": [
+      {
+        "boolean": false
+      }
+    ]
+  },
+  {
+    "name": "test.attribute.salary",
+    "values": [
+      {
+        "numberValue": "4200.0"
+      }
+    ]
+  },
+  {
+    "name": "test.attribute.surname",
+    "values": [
+      {
+        "string": "Klaus"
+      }
+    ]
+  },
+  {
+    "name": "test.attribute.utilization",
+    "values": [
+      {
+        "numberValue": "100.0"
+      }
+    ]
+  }
+]
+</code></pre>
