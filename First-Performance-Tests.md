@@ -11,3 +11,11 @@
 |----------------|---|---|---|
 |Postgres/Json|8.0s|20.1s|28.4s|
 |Oracle/Json|43.2s|1m 30.3s|1m 55.3s|
+
+3.Run, no custom indices, Methods: Look for AttributeName, value
+Maybe might be running into memory constraints, cpu running at 100% during queries
+
+|Database/Aproach|20%|50%|70%|Name - Value|10%|25%|35%|
+|----------------|---|---|---|-|---|---|---|
+|Postgres/Json|7.8s|19.0s|27.3s||6.6s|12.7s|12.3s|
+|Oracle/Json|42.7s|1m 25.0s|1m 59.7s||30.7s|51.7|1m 5.6s|
