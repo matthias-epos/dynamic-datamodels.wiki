@@ -56,5 +56,32 @@
 12:10:24.041 [main] INFO  de.eposcat.master.generators.CommonCaseSetup - Finished SimplePerformanceTest, duration: PT11M22.194S
 ```
 
-
 ### Test Class: BigAttributesCaseSetup.java
+```14:04:16.885 [main] INFO  org.testcontainers.utility.ImageNameSubstitutor - Image name substitution will be performed by: DefaultImageNameSubstitutor (ConfigurationFileImageNameSubstitutor)
+14:04:16.922 [main] INFO  org.testcontainers.dockerclient.DockerClientProviderStrategy - Loaded org.testcontainers.dockerclient.UnixSocketClientProviderStrategy from ~/.testcontainers.properties, will try it first
+14:04:17.867 [main] INFO  org.testcontainers.dockerclient.DockerClientProviderStrategy - Found Docker environment with local Unix socket (unix:///var/run/docker.sock)
+14:04:17.868 [main] INFO  org.testcontainers.DockerClientFactory - Docker host IP address is localhost
+14:04:17.922 [main] INFO  org.testcontainers.DockerClientFactory - Connected to docker: 
+  Server Version: 20.10.2
+  API Version: 1.41
+  Operating System: Docker Desktop
+  Total Memory: 1988 MB
+14:04:19.477 [main] INFO  org.testcontainers.DockerClientFactory - Ryuk started - will monitor and terminate Testcontainers containers on JVM exit
+14:04:19.477 [main] INFO  org.testcontainers.DockerClientFactory - Checking the system...
+14:04:19.478 [main] INFO  org.testcontainers.DockerClientFactory - ✔︎ Docker server version should be at least 1.6.0
+14:04:19.571 [main] INFO  org.testcontainers.DockerClientFactory - ✔︎ Docker environment should have more than 2GB free disk space
+14:04:19.595 [main] INFO  🐳 [mstrepos1/dynamic_datamodels:oracle] - Creating container for image: mstrepos1/dynamic_datamodels:oracle
+14:04:19.637 [main] INFO  🐳 [mstrepos1/dynamic_datamodels:oracle] - Reusing container with ID: 3acc8f86217bae169495e405b3a9a083d2754ccdcd972cd1b855967799e08adb and hash: 0e378d419269d4a5147fa78664f3418ef221f6d6
+14:04:19.638 [main] INFO  🐳 [mstrepos1/dynamic_datamodels:oracle] - Container mstrepos1/dynamic_datamodels:oracle is starting: 3acc8f86217bae169495e405b3a9a083d2754ccdcd972cd1b855967799e08adb
+14:04:19.670 [main] INFO  🐳 [mstrepos1/dynamic_datamodels:oracle] - Container mstrepos1/dynamic_datamodels:oracle started in PT2.8S
+14:04:19.671 [main] INFO  🐳 [mstrepos1/dynamic_datamodels:postgres] - Creating container for image: mstrepos1/dynamic_datamodels:postgres
+14:04:19.689 [main] INFO  🐳 [mstrepos1/dynamic_datamodels:postgres] - Reusing container with ID: fb1586ca7ba324d87f8795adb7a3f6b39cb2b413b0077b6bb29a267a5fb84e6b and hash: 0c26d3cfee5ef2f811827e91b1815c3f7c20e511
+14:04:19.690 [main] INFO  🐳 [mstrepos1/dynamic_datamodels:postgres] - Container mstrepos1/dynamic_datamodels:postgres is starting: fb1586ca7ba324d87f8795adb7a3f6b39cb2b413b0077b6bb29a267a5fb84e6b
+14:04:20.683 [main] INFO  🐳 [mstrepos1/dynamic_datamodels:postgres] - Container mstrepos1/dynamic_datamodels:postgres started in PT1.013S
+14:04:21.370 [main] INFO  de.eposcat.master.generators.PerformanceTestContainerStartup - Started Containers, generating initial data if no data exists yet
+14:04:43.996 [main] INFO  de.eposcat.master.generators.PerformanceTestContainerStartup - Initial data is already present in both containers, skipping creating data step..
+14:04:43.998 [main] INFO  de.eposcat.master.generators.BigAttributesCaseSetup - Started finding pages with big attribute
+14:04:51.564 [main] INFO  de.eposcat.master.generators.BigAttributesCaseSetup - Finished finding pages with big attribute, duration: PT7.566S
+14:04:51.564 [main] INFO  de.eposcat.master.generators.BigAttributesCaseSetup - Started changing value of single page with big attribute
+14:04:52.000 [main] INFO  de.eposcat.master.generators.BigAttributesCaseSetup - Finished changing value of single page with big attribute, duration: PT0.436S
+```
